@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvcom.a CMakeFiles/vcom.dir/src/VCOM.cpp.o CMakeFiles/vcom.dir/src/CRC.cpp.o
+/usr/bin/ranlib libvcom.a

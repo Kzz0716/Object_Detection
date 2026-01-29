@@ -1,0 +1,13 @@
+/home/kzz/Desktop/template/build/CMakeFiles/main.dir
+/home/kzz/Desktop/template/build/CMakeFiles/cameraCalibrate.dir
+/home/kzz/Desktop/template/build/CMakeFiles/edit_cache.dir
+/home/kzz/Desktop/template/build/CMakeFiles/rebuild_cache.dir
+/home/kzz/Desktop/template/build/include/camera_driver/CMakeFiles/camera_driver.dir
+/home/kzz/Desktop/template/build/include/camera_driver/CMakeFiles/edit_cache.dir
+/home/kzz/Desktop/template/build/include/camera_driver/CMakeFiles/rebuild_cache.dir
+/home/kzz/Desktop/template/build/include/vcom/CMakeFiles/vcom.dir
+/home/kzz/Desktop/template/build/include/vcom/CMakeFiles/edit_cache.dir
+/home/kzz/Desktop/template/build/include/vcom/CMakeFiles/rebuild_cache.dir
+/home/kzz/Desktop/template/build/include/apps/CMakeFiles/apps.dir
+/home/kzz/Desktop/template/build/include/apps/CMakeFiles/edit_cache.dir
+/home/kzz/Desktop/template/build/include/apps/CMakeFiles/rebuild_cache.dir
